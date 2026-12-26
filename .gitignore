@@ -1,3 +1,6 @@
 forms
 readme.txt
 *.zip
+.DS_Store
+TODO.md
+todo.md
